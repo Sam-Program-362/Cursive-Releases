@@ -2,6 +2,10 @@
 
 All notable releases of **Cursive** are documented here.
 
+## v1.1.1 (2026-12-28)
+- **Fixed Workspace Persistence & Zero Template Respawn:** Workspace edits, file creations, renames, and deletions now auto-save immediately (and flush on app background/close), and deleting all files keeps your workspace cleanly empty on reopen instead of re-injecting starter templates.
+- **Real Android Device Folder Storage (SAF):** Added an **Open Device Folder** bar in Explorer (and empty editor state) to open any real Android storage folder via Storage Access Framework, auto-reconnect on launch, and sync edits, new files, folders, renames, and deletions directly to device storage.
+
 ## v1.1.0 (2026-12-28)
 - **Smarter Compact IntelliSense:** Scaled popup +15% for easier thumb selection while staying compact, tightened mobile trigger delay, added syntax-tree string/comment suppression (preserving f-string expressions), dot-triggered `str`/`list`/`dict`/`set` built-ins with type inference, and local class/instance/subclass discovery.
 - **Persistent AI Chat Sessions & 1-Tap Replace:** Added per-file and whole-project chat persistence with automatic secret redaction, a **New Session** reset control, and 1-tap Undo-safe **Replace** alongside **Copy** and **Insert**.

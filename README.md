@@ -106,10 +106,10 @@ See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md) for full details.
 
 ## Installation & Verification
 
-1. Open the [Latest Release](https://github.com/Sam-Program-362/Cursive-Releases/releases/latest) and download `Cursive-v1.1.0-signed.apk` (64-bit Android 8.0+ / `arm64-v8a` & `x86_64`).
+1. Open the [Latest Release](https://github.com/Sam-Program-362/Cursive-Releases/releases/latest) and download `Cursive-v1.1.1-signed.apk` (64-bit Android 8.0+ / `arm64-v8a` & `x86_64`).
 2. *(Optional)* Verify the APK integrity using the accompanying `.sha256` file:
    ```bash
-   sha256sum -c Cursive-v1.1.0-signed.apk.sha256
+   sha256sum -c Cursive-v1.1.1-signed.apk.sha256
    ```
 3. Tap the downloaded APK on your Android device and allow installation from your browser or file manager.
 4. Future official releases are signed with the same permanent release key, so upgrades install cleanly in place without losing your workspace.
