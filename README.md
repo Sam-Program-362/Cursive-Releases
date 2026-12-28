@@ -26,18 +26,32 @@
       <sub><b>VS Code Dark+ Editor & QuickKey Bar</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/screenshots/02-intellisense-class.png" alt="Compact IntelliSense" width="230" /><br />
-      <sub><b>Compact IntelliSense & Symbol Discovery</b></sub>
+      <img src="assets/screenshots/02-intellisense-class.png" alt="Python Compact IntelliSense" width="230" /><br />
+      <sub><b>Python IntelliSense, Stdlib & Imports</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/screenshots/03-intellisense-light.png" alt="GitHub Light Theme" width="230" /><br />
-      <sub><b>GitHub Light Theme & Autocomplete</b></sub>
+      <img src="assets/screenshots/10-intellisense-js-ts.png" alt="JS and TS Compact IntelliSense" width="230" /><br />
+      <sub><b>JS, TS & C++ Compact IntelliSense</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="assets/screenshots/04-terminal-python.png" alt="On-Device Interactive Terminal" width="230" /><br />
-      <sub><b>On-Device Terminal & Interactive stdin</b></sub>
+      <img src="assets/screenshots/11-typescript-runner.png" alt="On-Device TypeScript Runner" width="230" /><br />
+      <sub><b>On-Device TypeScript Runner</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/12-multifile-html-preview.png" alt="Multi-File HTML CSS JS Live Preview" width="230" /><br />
+      <sub><b>Multi-File HTML / CSS / JS Preview</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/04-terminal-python.png" alt="On-Device Interactive Python Terminal" width="230" /><br />
+      <sub><b>Embedded Python 3.12 & Interactive stdin</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/09-learn-challenges.png" alt="Multi-Language Coding Challenges" width="230" /><br />
+      <sub><b>Multi-Language Challenges (Py · JS · TS)</b></sub>
     </td>
     <td align="center" width="33%">
       <img src="assets/screenshots/05-ai-chat-replace.png" alt="AI Chat with 1-Tap Replace" width="230" /><br />
@@ -55,11 +69,11 @@
     </td>
     <td align="center" width="33%">
       <img src="assets/screenshots/08-explorer-drawer.png" alt="Project Explorer and SAF" width="230" /><br />
-      <sub><b>Multi-File Explorer & Device Folder (SAF)</b></sub>
+      <sub><b>Multi-File Explorer, Quick Templates & SAF</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/screenshots/09-learn-challenges.png" alt="Built-in Coding Challenges" width="230" /><br />
-      <sub><b>Built-in Coding Challenges</b></sub>
+      <img src="assets/screenshots/03-intellisense-light.png" alt="GitHub Light Theme" width="230" /><br />
+      <sub><b>GitHub Light Theme & Autocomplete</b></sub>
     </td>
   </tr>
 </table>
@@ -69,32 +83,35 @@
 Cursive is built as a **general-purpose, multi-language mobile code editor**—not a single-language IDE.
 
 | Language / Format | Extensions | Syntax, Folding & Brackets | Autocomplete | On-Device Run / Preview |
-| :--- | :--- | :---: | :---: | :--- |
-| **JavaScript / JSX / JSON** | `.js`, `.mjs`, `.cjs`, `.jsx`, `.json` | Yes | Built-in | Sandboxed Web Worker JS Runner |
-| **TypeScript / TSX** | `.ts`, `.tsx` | Yes | Built-in | Edit, AI & GitHub Sync |
-| **HTML** | `.html`, `.htm` | Yes | Tag & Attribute | Live Sandboxed HTML Preview |
-| **CSS / SCSS** | `.css`, `.scss` | Yes | Property & Value | Live Preview via HTML |
-| **Python** | `.py`, `.pyw` | Yes | Compact IntelliSense (dot methods & local classes) | Embedded Python 3.12 + Interactive `stdin` |
-| **C / C++** | `.c`, `.h`, `.cpp`, `.cc`, `.cxx`, `.hpp`, `.hh` | Yes | — | Edit, AI & GitHub Sync |
+| :--- | :--- | :---: | :--- | :--- |
+| **JavaScript / JSX / JSON** | `.js`, `.mjs`, `.cjs`, `.jsx`, `.json` | Yes | Compact IntelliSense (`Array`, `String`, `Promise`, `console`, `Math`, `JSON`, DOM & workspace symbols) | Sandboxed Web Worker JS Runner |
+| **TypeScript / TSX** | `.ts`, `.tsx` | Yes | Compact IntelliSense (types, interfaces, classes & dot methods) | On-Device TypeScript Runner (lazy Sucrase + Worker) |
+| **HTML** | `.html`, `.htm` | Yes | Tag & Attribute | Multi-File Live Preview (inlines local CSS & JS) |
+| **CSS / SCSS** | `.css`, `.scss` | Yes | Property & Value | Auto-Links Sibling HTML Live Preview |
+| **Python** | `.py`, `.pyw` | Yes | Compact IntelliSense (20 stdlib modules, cross-file `.py` imports, chained classes & dot methods) | Embedded Python 3.12 + Interactive `stdin` |
+| **C / C++** | `.c`, `.h`, `.cpp`, `.cc`, `.cxx`, `.hpp`, `.hh` | Yes | Compact IntelliSense (STL containers, `#include` headers, structs & classes) | Edit, AI & GitHub Sync |
 | **Markdown & Text** | `.md`, `.markdown`, `.txt` | Yes | — | Edit & Per-File Markdown Notepad |
 
 ## Key Features
 
 ### Mobile-First VS Code–Grade Editor
 - **Ergonomic Touch Editing:** Smart full-indent Backspace, half-screen scroll-past-end, depth-colored bracket pairs, gutter code folding, optional Code Minimap, 7 crisp monospace fonts, and a thumb-zone **QuickKey Bar** (`Tab`, `Shift+Tab`, `Undo`, `Redo`, `()`, `[]`, `{}`, quotes, and more).
-- **Compact IntelliSense:** Thumb-friendly autocomplete popup built to stay out of your way while typing, with syntax-aware completions across web languages and deep dot-method + local class discovery for Python.
+- **Universal Compact IntelliSense:** Thumb-friendly autocomplete popup built to stay out of your way while typing—covering Python (20 stdlib modules, cross-file workspace `.py` imports, and chained class/attribute inference), JavaScript/TypeScript (built-in dot methods, types, DOM, and workspace symbols), HTML/CSS, and C/C++ (STL containers, headers, and local structs/classes).
+- **Quick File Templates:** Create boilerplate files in one tap from Explorer (`Py`, `JS`, `TS`, `HTML`, `C++`) alongside multi-language starter projects.
 - **Keyboard Friendly:** Dedicated Android IME suggestions toggle built to work cleanly with power keyboards like HydraBoard.
 
-### On-Device Execution & Live Preview
-- **Sandboxed JavaScript & Live HTML Preview:** Run JavaScript inside an isolated Blob Web Worker (with 4-second timeout and 500-line output cap) and preview HTML/CSS pages live inside a restricted `sandbox="allow-scripts"` frame.
+### On-Device Execution & Multi-File Live Preview
+- **On-Device TypeScript & JavaScript Runner:** Run `.ts`, `.tsx`, `.js`, and `.jsx` offline inside an isolated Blob Web Worker (lazy-loaded Sucrase transpiler, 4-second timeout, 500-line output cap).
+- **Multi-File HTML/CSS/JS Live Preview:** Preview `.html` files inside a restricted `sandbox="allow-scripts"` frame that automatically inlines local `<link rel="stylesheet">` and `<script src>` workspace files—or hit Run directly on a `.css` file to preview its sibling HTML page.
 - **Built-In Python 3.12 Runtime:** Embedded 64-bit CPython 3.12 (`arm64-v8a`, `x86_64`, **16 KB page-size aligned** for Android 15+) with live streaming `stdout`/`stderr`, interactive `input()`, and cooperative Stop/timeout protection.
 - **Real Device Folders:** Open and save multi-file projects directly on your phone using Android's Storage Access Framework (SAF) with a 5 MB safety read cap.
 
 ### Themes, Notepad & Optional Modules
+- **Multi-Language Learn-by-Doing:** Practice with **11 interactive coding challenges** across **Python (5)**, **JavaScript (3)**, and **TypeScript (3)** with syntax-highlighted mini-editors and live on-device test verification.
 - **Themes & Colors Studio:** 9 built-in themes (Dark+, One Dark Pro, Dracula, Tokyo Night, Catppuccin Mocha, Nord, GitHub Light, Visual Studio Light, High Contrast) plus a Custom Theme Builder with live preview.
 - **Per-File Markdown Notepad:** Keep notes, scratch snippets, or TODOs right alongside any file in your workspace.
 - **Optional BYOK AI Coding Assistant:** Works across every language with 11 provider presets (OpenAI, Anthropic, Gemini, OpenRouter, Groq, DeepSeek, Mistral, xAI, Ollama, Custom, and more), persistent per-file or project-scoped chat sessions, automatic secret redaction, and 1-tap **Copy**, **Insert**, or Undo-safe **Replace**.
-- **GitHub Sync & Coding Challenges:** Sync projects with GitHub using a personal access token, or practice with built-in interactive coding challenges.
+- **GitHub Sync:** Sync projects with GitHub using a personal access token.
 
 ## Security & Privacy Highlights
 - **Zero Telemetry, Offline-First:** Your code stays on your device. No analytics, no tracking, no mandatory accounts.
@@ -106,16 +123,16 @@ See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md) for full details.
 
 ## Installation & Verification
 
-1. Open the [Latest Release](https://github.com/Sam-Program-362/Cursive-Releases/releases/latest) and download `Cursive-v1.1.1-signed.apk` (64-bit Android 8.0+ / `arm64-v8a` & `x86_64`).
+1. Open the [Latest Release](https://github.com/Sam-Program-362/Cursive-Releases/releases/latest) and download `Cursive-v1.2.0-signed.apk` (64-bit Android 8.0+ / `arm64-v8a` & `x86_64`).
 2. *(Optional)* Verify the APK integrity using the accompanying `.sha256` file:
    ```bash
-   sha256sum -c Cursive-v1.1.1-signed.apk.sha256
+   sha256sum -c Cursive-v1.2.0-signed.apk.sha256
    ```
 3. Tap the downloaded APK on your Android device and allow installation from your browser or file manager.
 4. Future official releases are signed with the same permanent release key, so upgrades install cleanly in place without losing your workspace.
 
 ## Feedback & Issue Reporting
-Found a bug or have an idea for Cursive v1.2?
+Found a bug or have an idea for Cursive v1.3?
 - [Report a Bug](https://github.com/Sam-Program-362/Cursive-Releases/issues/new?template=bug_report.md)
 - [Request a Feature](https://github.com/Sam-Program-362/Cursive-Releases/issues/new?template=feature_request.md)
 
