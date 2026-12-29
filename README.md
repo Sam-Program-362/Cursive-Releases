@@ -135,6 +135,7 @@ See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md) for complete details
    ```
 3. Open the downloaded APK on your Android device and approve installation from your browser or file manager.
 4. Official releases are signed with the same permanent release key so upgrades install cleanly in place without data loss.
+5. *(Optional)* For automatic release update tracking on Android, add `https://github.com/Sam-Program-362/Cursive-Releases` to [Obtainium](https://github.com/ImranR98/Obtainium). Independent scan report for v1.3.0: [VirusTotal (0 / 60)](https://www.virustotal.com/gui/file/cb7549566f1f79769c3815cd047c25a5096feef7276f2a0df21895f079d6c5ec).
 
 ## Feedback & Issue Reporting
 To report an issue or submit a feature request for a future release:
