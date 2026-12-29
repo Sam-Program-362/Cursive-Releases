@@ -95,8 +95,8 @@ Cursive is built as a **general-purpose, multi-language mobile code editor**—n
 ## Key Features
 
 ### Mobile-First VS Code–Grade Editor
-- **Ergonomic Touch Editing:** Smart full-indent Backspace, half-screen scroll-past-end, depth-colored bracket pairs, gutter code folding, optional Code Minimap, 7 crisp monospace fonts, and a thumb-zone **QuickKey Bar** (`Tab`, `Shift+Tab`, `Undo`, `Redo`, `()`, `[]`, `{}`, quotes, and more).
-- **Universal Compact IntelliSense:** Thumb-friendly autocomplete popup built to stay out of your way while typing—covering Python (20 stdlib modules, cross-file workspace `.py` imports, and chained class/attribute inference), JavaScript/TypeScript (built-in dot methods, types, DOM, and workspace symbols), HTML/CSS, and C/C++ (STL containers, headers, and local structs/classes).
+- **Ergonomic Touch Editing:** Subtle **1px Indent Guides** (toggleable in Settings), wider one-handed **Run button**, **QuickKey Bar Search & Replace**, smart full-indent Backspace, half-screen scroll-past-end, depth-colored bracket pairs, gutter code folding, optional Code Minimap, 7 crisp monospace fonts, and a thumb-zone **QuickKey Bar** (`Tab`, `Shift+Tab`, `Undo`, `Redo`, `()`, `[]`, `{}`, quotes, and more).
+- **100% Complete Multi-Language IntelliSense:** Thumb-friendly autocomplete popup built to stay out of your way while typing—covering full Python 3.12 built-ins (20 stdlib modules, cross-file workspace `.py` imports, and chained class/attribute inference), JavaScript (ES2024 + DOM), TypeScript 5.x (all utility types & keywords), HTML5/CSS3, and C/C++20 STL (headers, containers, algorithms, and local structs/classes).
 - **Quick File Templates:** Create boilerplate files in one tap from Explorer (`Py`, `JS`, `TS`, `HTML`, `C++`) alongside multi-language starter projects.
 - **Keyboard Friendly:** Dedicated Android IME suggestions toggle built to work cleanly with power keyboards like HydraBoard.
 
@@ -107,6 +107,7 @@ Cursive is built as a **general-purpose, multi-language mobile code editor**—n
 - **Real Device Folders:** Open and save multi-file projects directly on your phone using Android's Storage Access Framework (SAF) with a 5 MB safety read cap.
 
 ### Themes, Notepad & Optional Modules
+- **5-Language Offline A–Z Wiki (1,169 Audited Entries):** Calm, distraction-free offline reference drawer right in the Explorer footer with A–Z index, category pills, instant ranked search, syntax-highlighted examples, and cross-links—covering **Python 3.12 (278)**, **JavaScript ES2024 + DOM (307)**, **TypeScript 5.x (71)**, **HTML5 & CSS3 (291)**, and **C / C++20 STL (222)**.
 - **Multi-Language Learn-by-Doing:** Practice with **11 interactive coding challenges** across **Python (5)**, **JavaScript (3)**, and **TypeScript (3)** with syntax-highlighted mini-editors and live on-device test verification.
 - **Themes & Colors Studio:** 9 built-in themes (Dark+, One Dark Pro, Dracula, Tokyo Night, Catppuccin Mocha, Nord, GitHub Light, Visual Studio Light, High Contrast) plus a Custom Theme Builder with live preview.
 - **Per-File Markdown Notepad:** Keep notes, scratch snippets, or TODOs right alongside any file in your workspace.
@@ -123,16 +124,16 @@ See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md) for full details.
 
 ## Installation & Verification
 
-1. Open the [Latest Release](https://github.com/Sam-Program-362/Cursive-Releases/releases/latest) and download `Cursive-v1.2.0-signed.apk` (64-bit Android 8.0+ / `arm64-v8a` & `x86_64`).
+1. Open the [Latest Release](https://github.com/Sam-Program-362/Cursive-Releases/releases/latest) and download `Cursive-v1.3.0-signed.apk` (64-bit Android 8.0+ / `arm64-v8a` & `x86_64`).
 2. *(Optional)* Verify the APK integrity using the accompanying `.sha256` file:
    ```bash
-   sha256sum -c Cursive-v1.2.0-signed.apk.sha256
+   sha256sum -c Cursive-v1.3.0-signed.apk.sha256
    ```
 3. Tap the downloaded APK on your Android device and allow installation from your browser or file manager.
 4. Future official releases are signed with the same permanent release key, so upgrades install cleanly in place without losing your workspace.
 
 ## Feedback & Issue Reporting
-Found a bug or have an idea for Cursive v1.3?
+Found a bug or have an idea for Cursive v1.4?
 - [Report a Bug](https://github.com/Sam-Program-362/Cursive-Releases/issues/new?template=bug_report.md)
 - [Request a Feature](https://github.com/Sam-Program-362/Cursive-Releases/issues/new?template=feature_request.md)
 
