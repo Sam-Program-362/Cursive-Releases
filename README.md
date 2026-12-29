@@ -22,16 +22,30 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="assets/screenshots/01-editor-dark.png" alt="Dark+ Mobile Editor" width="230" /><br />
-      <sub><b>Dark+ Editor & QuickKey Bar</b></sub>
+      <img src="assets/screenshots/01-editor-dark.png" alt="Dark+ Editor with Indent Guides and QuickKey Bar" width="230" /><br />
+      <sub><b>Dark+ Editor, Indent Guides & QuickKey Bar</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/screenshots/02-intellisense-class.png" alt="Python Compact IntelliSense" width="230" /><br />
-      <sub><b>Python IntelliSense, Stdlib & Imports</b></sub>
+      <img src="assets/screenshots/13-search-replace.png" alt="QuickKey Bar Search and Replace" width="230" /><br />
+      <sub><b>QuickKey Bar Search & Replace</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/screenshots/10-intellisense-js-ts.png" alt="JavaScript and TypeScript Compact IntelliSense" width="230" /><br />
-      <sub><b>JS, TS & C++ Compact IntelliSense</b></sub>
+      <img src="assets/screenshots/08-explorer-drawer.png" alt="Explorer with Templates, SAF and Wiki Footer" width="230" /><br />
+      <sub><b>Explorer, Templates, SAF & Wiki Footer</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/14-wiki-az-index.png" alt="5-Language Offline Reference Wiki A-Z Index" width="230" /><br />
+      <sub><b>5-Language Offline Reference Wiki (A–Z)</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/15-wiki-article-reader.png" alt="Offline Wiki Article View with Examples and Cross-Links" width="230" /><br />
+      <sub><b>Wiki Article View, Examples & Cross-Links</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/10-intellisense-js-ts.png" alt="Multi-Language Compact IntelliSense" width="230" /><br />
+      <sub><b>Multi-Language Compact IntelliSense</b></sub>
     </td>
   </tr>
   <tr>
@@ -44,36 +58,22 @@
       <sub><b>Multi-File HTML / CSS / JS Preview</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/screenshots/04-terminal-python.png" alt="On-Device Interactive Python Terminal" width="230" /><br />
+      <img src="assets/screenshots/04-terminal-python.png" alt="Embedded Python 3.12 Terminal" width="230" /><br />
       <sub><b>Embedded Python 3.12 & Interactive stdin</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="assets/screenshots/09-learn-challenges.png" alt="Multi-Language Coding Challenges" width="230" /><br />
-      <sub><b>Multi-Language Challenges (Py · JS · TS)</b></sub>
+      <img src="assets/screenshots/09-learn-challenges.png" alt="Interactive Coding Challenges" width="230" /><br />
+      <sub><b>Interactive Challenges (Py · JS · TS)</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/screenshots/05-ai-chat-replace.png" alt="AI Assistant with One-Tap Replace" width="230" /><br />
+      <img src="assets/screenshots/05-ai-chat-replace.png" alt="Persistent AI Chat and Undo-Safe Replace" width="230" /><br />
       <sub><b>Persistent AI Chat & Undo-Safe Replace</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/screenshots/06-biometric-key-lock.png" alt="Biometric API Key Lock" width="230" /><br />
+      <img src="assets/screenshots/06-biometric-key-lock.png" alt="Biometric and Device-Lock API Key Protection" width="230" /><br />
       <sub><b>Biometric / Device-Lock Key Protection</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/07-theme-studio.png" alt="Themes and Colors Studio" width="230" /><br />
-      <sub><b>Themes & Colors Studio (9 Themes + Custom)</b></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/08-explorer-drawer.png" alt="Project Explorer and Device Folders" width="230" /><br />
-      <sub><b>Multi-File Explorer, Quick Templates & SAF</b></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/03-intellisense-light.png" alt="GitHub Light Theme" width="230" /><br />
-      <sub><b>GitHub Light Theme & Autocomplete</b></sub>
     </td>
   </tr>
 </table>
